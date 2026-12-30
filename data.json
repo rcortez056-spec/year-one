@@ -1,1 +1,758 @@
-[{"name": "Ramon-Cortez", "date": "2026-06-26", "about": "Profile repository with working AI agent demos, autonomous workflows, and enterprise RAG architecture.", "language": "HTML", "url": "https://github.com/rcortez056-spec/Ramon-Cortez"}, {"name": "email-threat-detection-pipeline", "date": "2026-07-22", "about": "Enterprise-grade 5-node email threat detection and response pipeline built with deterministic guardrails.", "language": "HTML", "url": "https://github.com/rcortez056-spec/email-threat-detection-pipeline"}, {"name": "dreamdex-bot-kit", "date": "2026-10-19", "about": "Containerized trading bot pipeline for DreamDEX (Somnia's on-chain CLOB) \u2014 deployed via GitHub and Railway", "language": "", "url": "https://github.com/rcortez056-spec/dreamdex-bot-kit"}, {"name": "failsafe-gateway-system", "date": "2026-10-23", "about": "Automated fail-safe gateway for multi-agent workflows \u2014 routes unhandled edge cases to quarantine and prevents cascading failures.", "language": "HTML", "url": "https://github.com/rcortez056-spec/failsafe-gateway-system"}, {"name": "local-assist", "date": "2026-10-28", "about": "A lightweight, offline-first text utility built for the AI Yako Hackathon (Offline AI Apps Track).", "language": "", "url": "https://github.com/rcortez056-spec/local-assist"}, {"name": "gitbridge-ai", "date": "2026-10-30", "about": "Open source Node.js webhook server that uses AI to automate GitHub repo management \u2014 issue triage, PR summaries, stale branch detection, and label routing in real time.", "language": "JavaScript", "url": "https://github.com/rcortez056-spec/gitbridge-ai"}, {"name": "qnx-realtime-monitor", "date": "2026-11-03", "about": "Real-time system monitor for QNX 8.0 \u2014 cross-compiled for x86_64 and aarch64le using QNX SDP 8.0 toolchain", "language": "C", "url": "https://github.com/rcortez056-spec/qnx-realtime-monitor"}, {"name": "self-healing-orchestration-pipeline", "date": "2026-11-07", "about": "Autonomous agent pipeline featuring dynamic schema patching, deterministic error handling, and automated SLA recovery.", "language": "HTML", "url": "https://github.com/rcortez056-spec/self-healing-orchestration-pipeline"}, {"name": "rcortez056-spec", "date": "2026-11-09", "about": "Production-grade AI agent systems, multi-agent pipelines, and autonomous workflow architecture. 60 agents built. Proof of work inside.", "language": "Python", "url": "https://github.com/rcortez056-spec/rcortez056-spec"}, {"name": "agentweb-core", "date": "2026-11-12", "about": "An open-source browser-based agent network runtime conforming to the open agentic web specification.", "language": "JavaScript", "url": "https://github.com/rcortez056-spec/agentweb-core"}, {"name": "localgraph-core", "date": "2026-11-12", "about": "Embedded zero-server graph memory engine for autonomous AI agents.", "language": "Python", "url": "https://github.com/rcortez056-spec/localgraph-core"}, {"name": "wordchain2026", "date": "2026-11-14", "about": "", "language": "TypeScript", "url": "https://github.com/rcortez056-spec/wordchain2026"}, {"name": "agent-pipeline", "date": "2026-11-16", "about": "Production-grade autonomous agent pipeline with CI/CD automation, telemetry auditing, and code quality enforcement via GitHub Actions.", "language": "", "url": "https://github.com/rcortez056-spec/agent-pipeline"}, {"name": "sentinel_guard_engine", "date": "2026-11-18", "about": "Rules-based guard engine for screening and quarantining untrusted inputs before they reach downstream AI agents or storage.", "language": "HTML", "url": "https://github.com/rcortez056-spec/sentinel_guard_engine"}, {"name": "truth-engine-immutable-ledger", "date": "2026-11-22", "about": "Append-only event log with hash chaining. Browser demo using a simple hash; SHA-256 planned for real use.", "language": "HTML", "url": "https://github.com/rcortez056-spec/truth-engine-immutable-ledger"}, {"name": "ramoncortezai-demos", "date": "2026-12-01", "about": "AI cybersecurity demos \u2014 Avengers SOC and ARS Autonomous Reasoning System", "language": "HTML", "url": "https://github.com/rcortez056-spec/ramoncortezai-demos"}, {"name": "airlock", "date": "2026-12-04", "about": "Egress & API Action Firewall: scores outbound agent API calls against a threat rules engine before they fire, and logs BLOCK/QUARANTINE/ALLOW verdicts to a tamper-evident SHA-256 hash-chained ledger. Zero dependencies.", "language": "JavaScript", "url": "https://github.com/rcortez056-spec/airlock"}, {"name": "eval-cost-router", "date": "2026-12-06", "about": "Complexity-based LLM model router with cost ledger. Python, tested, no API calls.", "language": "HTML", "url": "https://github.com/rcortez056-spec/eval-cost-router"}, {"name": "agent-guardrail-cli", "date": "2026-12-07", "about": "CLI that audits and blocks unsafe AI agent actions before they fire \u2014 pass/fail verdicts and an immutable audit trail.", "language": "HTML", "url": "https://github.com/rcortez056-spec/agent-guardrail-cli"}, {"name": "agent-stress-simulator", "date": "2026-12-07", "about": "Stress test AI agents against adversarial inputs \u2014 prompt injection, malformed JSON, and rate-limit drops \u2014 with a live readiness score.", "language": "HTML", "url": "https://github.com/rcortez056-spec/agent-stress-simulator"}, {"name": "ai-architecture-blueprints", "date": "2026-12-07", "about": "Visual reference for production AI systems \u2014 RAG pipelines, multi-agent orchestration, state machines, and vector store architecture.", "language": "HTML", "url": "https://github.com/rcortez056-spec/ai-architecture-blueprints"}, {"name": "doc-ingestion-pipeline", "date": "2026-12-07", "about": "Live dashboard showing multi-format document ingestion with token tracking, chunk sizing, and normalized JSON output.", "language": "HTML", "url": "https://github.com/rcortez056-spec/doc-ingestion-pipeline"}, {"name": "sentinel-os", "date": "2026-12-08", "about": "Design and stub modules for a distributed agent operating system: runtime, sandbox, mesh and a hash-chained ledger.", "language": "HTML", "url": "https://github.com/rcortez056-spec/sentinel-os"}, {"name": "adversarial-evolution-arena", "date": "2026-12-09", "about": "Red vs blue agent swarms fight over a live system topology. The graph rewires itself to survive, every mutation is SHA-256 hash-chained, and the hardened architecture exports as LangGraph code.", "language": "HTML", "url": "https://github.com/rcortez056-spec/adversarial-evolution-arena"}, {"name": "durable-agent-workflow", "date": "2026-12-09", "about": "Crash-safe multi-agent workflow engine with checkpointed state, guardrails, and a tamper-evident audit log. Built by Ramon Cortez.", "language": "Python", "url": "https://github.com/rcortez056-spec/durable-agent-workflow"}, {"name": "strata", "date": "2026-12-10", "about": "Your git history, drawn as a landscape. Python engine, JavaScript front end.", "language": "Python", "url": "https://github.com/rcortez056-spec/strata"}, {"name": "readme-check", "date": "2026-12-11", "about": "Checks a README's links, file paths and commands against the repo. Python, no dependencies.", "language": "Python", "url": "https://github.com/rcortez056-spec/readme-check"}, {"name": "agent-trace-diff", "date": "2026-12-12", "about": "Compare a folder of AI agent runs with one good run and group them by where they first went wrong. Python, standard library only.", "language": "Python", "url": "https://github.com/rcortez056-spec/agent-trace-diff"}, {"name": "env-check", "date": "2026-12-12", "about": "Compares the environment variables your code reads with your .env.example. Python and JavaScript, standard library only.", "language": "Python", "url": "https://github.com/rcortez056-spec/env-check"}, {"name": "cron-map", "date": "2026-12-13", "about": "Draw a crontab as a week map, find jobs that start together, and get suggested minute changes. Python, no dependencies.", "language": "Python", "url": "https://github.com/rcortez056-spec/cron-map"}, {"name": "log-lens", "date": "2026-12-13", "about": "Turn a log file into an error timeline: spikes, grouped repeated errors, and quiet gaps. Python, no dependencies.", "language": "Python", "url": "https://github.com/rcortez056-spec/log-lens"}, {"name": "schema-drift", "date": "2026-12-13", "about": "Compare two JSON samples and see what changed in their structure, and which changes would break code. Includes an interactive report.", "language": "Python", "url": "https://github.com/rcortez056-spec/schema-drift"}, {"name": "paste-guard", "date": "2026-12-14", "about": "Check text for secrets and personal data before you paste it. Runs in your browser, nothing is sent anywhere.", "language": "JavaScript", "url": "https://github.com/rcortez056-spec/paste-guard"}, {"name": "retry-storm", "date": "2026-12-14", "about": "Retry with backoff, jitter and a shared retry budget, plus a simulator that shows why the budget matters.", "language": "JavaScript", "url": "https://github.com/rcortez056-spec/retry-storm"}, {"name": "answer-checker", "date": "2026-12-15", "about": "Rule checks for LLM output (JSON schema, numbers, phrases) plus a cascade that escalates to a bigger model only when a check fails.", "language": "Python", "url": "https://github.com/rcortez056-spec/answer-checker"}, {"name": "agent-action-ledger", "date": "2026-12-16", "about": "Tamper-evident log of what AI agents did. Hash-chained entries, a verify command and replay. Python, no dependencies.", "language": "Python", "url": "https://github.com/rcortez056-spec/agent-action-ledger"}, {"name": "red-team-harness", "date": "2026-12-16", "about": "Attack your own AI agent and see what breaks: prompt injection, secret leaks and tool misuse, checked with plain rules. Python no dependencies.", "language": "Python", "url": "https://github.com/rcortez056-spec/red-team-harness"}, {"name": "run-budget-guard", "date": "2026-12-16", "about": "Hard limits and loop detection for AI agent runs. Caps tokens, cost, steps and time, with a plain stop report. Python, no dependencies.", "language": "Python", "url": "https://github.com/rcortez056-spec/run-budget-guard"}, {"name": "prompt-clash", "date": "2026-12-17", "about": "Find instructions that contradict each other inside an AI agent's system prompt. Offline, zero dependencies, CI-friendly exit codes.", "language": "Python", "url": "https://github.com/rcortez056-spec/prompt-clash"}, {"name": "agent-reliability", "date": "2026-12-18", "about": "Pre-deploy gate for AI agent repos: MCP config, secrets, env vars, schema drift, logs and retry loops in one report. CLI and GitHub Action.", "language": "Python", "url": "https://github.com/rcortez056-spec/agent-reliability"}, {"name": "mcp-config-audit", "date": "2026-12-18", "about": "Static audit of MCP server config files. Flags hardcoded secrets, unpinned packages, broad paths, cleartext URLs, shell strings, privileged runs and disabled TLS checks.", "language": "Python", "url": "https://github.com/rcortez056-spec/mcp-config-audit"}, {"name": "context-compactor", "date": "2026-12-19", "about": "Shrink a long AI chat history to a token budget, and check which facts survived. Python and CLI, no dependencies.", "language": "Python", "url": "https://github.com/rcortez056-spec/context-compactor"}, {"name": "guarded-agent-runner", "date": "2026-12-20", "about": "Run AI agents through a duplicate guard, a loop watchdog and a tamper-evident ledger. Python and CLI, no dependencies.", "language": "Python", "url": "https://github.com/rcortez056-spec/guarded-agent-runner"}, {"name": "handoff-watchdog", "date": "2026-12-20", "about": "Find handoff loops, repeated messages and deadlocks in a multi-agent trace. Python and CLI, no dependencies.", "language": "Python", "url": "https://github.com/rcortez056-spec/handoff-watchdog"}, {"name": "json-repair", "date": "2026-12-20", "about": "Repairs the broken JSON that language models write and lists every change it made. Live demo, stdlib only.", "language": "Python", "url": "https://github.com/rcortez056-spec/json-repair"}, {"name": "similar-prompt-cache", "date": "2026-12-20", "about": "Prompt cache that reuses near-identical answers and refuses wrong matches. Stdlib only.", "language": "Python", "url": "https://github.com/rcortez056-spec/similar-prompt-cache"}, {"name": "crashproof-agent", "date": "2026-12-21", "about": "One agent loop that repairs bad JSON, retries, compacts history, runs side effects once and stops loops. Tamper-evident log. Stdlib only.", "language": "Python", "url": "https://github.com/rcortez056-spec/crashproof-agent"}, {"name": "llm-cassette", "date": "2026-12-21", "about": "Record a model's replies once, replay them in tests. No live model calls. Stdlib only.", "language": "Python", "url": "https://github.com/rcortez056-spec/llm-cassette"}, {"name": "finish-audit", "date": "2026-12-22", "about": "Find LLM responses that were silently cut off in your saved API logs. Flags truncated tool calls and broken arguments. Python, no dependencies.", "language": "Python", "url": "https://github.com/rcortez056-spec/finish-audit"}, {"name": "grade-wobble", "date": "2026-12-22", "about": "Grade each essay several times with an AI grader and flag the grades that move. Python, no dependencies.", "language": "Python", "url": "https://github.com/rcortez056-spec/grade-wobble"}, {"name": "pass-rate", "date": "2026-12-22", "about": "Run a command many times and see how often it really passes, with an honest confidence range. Built for flaky AI agent tests. Python, no dependencies.", "language": "Python", "url": "https://github.com/rcortez056-spec/pass-rate"}, {"name": "repeatproof", "date": "2026-12-23", "about": "Run an AI agent's tasks many times and prove how often and how steadily it gets them right. Pass-rate range, answer steadiness and cut-off detection in one verdict, then re-check saved runs in CI with no model. Python, no dependencies.", "language": "Python", "url": "https://github.com/rcortez056-spec/repeatproof"}, {"name": "repeatproof", "date": "2026-12-23", "about": "Run an AI agent's tasks many times and prove how often and how steadily it gets them right. Pass-rate range, answer steadiness and cut-off detection in one verdict, then re-check saved runs in CI with no model. Python, no dependencies.", "language": "Python", "url": "https://github.com/rcortez056-spec/repeatproof"}, {"name": "factrelay", "date": "2026-12-24", "about": "Do the facts survive the handoff? Runs an agent-to-agent handoff many times, checks every fact, and saves a proof anyone can re-check without a model.", "language": "Python", "url": "https://github.com/rcortez056-spec/factrelay"}, {"name": "agent-date-check", "date": "2026-12-25", "about": "Catches wrong dates in AI agent logs: weekdays that don't match, dates that don't exist, and messages that say one day while the tool call booked another.", "language": "Python", "url": "https://github.com/rcortez056-spec/agent-date-check"}, {"name": "agent-flight-recorder", "date": "2026-12-26", "about": "Record what an AI agent did, replay it, and turn failures into tests. Runs on your own computer.", "language": "Python", "url": "https://github.com/rcortez056-spec/agent-flight-recorder"}, {"name": "agent-black-box", "date": "2026-12-27", "about": "Stop a risky AI agent action, record the run, and turn it into a test.", "language": "Python", "url": "https://github.com/rcortez056-spec/agent-black-box"}, {"name": "tool-lint", "date": "2026-12-27", "about": "Check that your AI agent's tool list still matches the Python code behind it.", "language": "Python", "url": "https://github.com/rcortez056-spec/tool-lint"}, {"name": "left-open", "date": "2026-12-28", "about": "Find what an AI agent run opened and never closed.", "language": "Python", "url": "https://github.com/rcortez056-spec/left-open"}, {"name": "same-story", "date": "2026-12-30", "about": "Do your README, website and store listing say the same thing? Finds prices, versions and counts that don't match", "language": "Python", "url": "https://github.com/rcortez056-spec/same-story"}]
+[
+ {
+  "name": "Ramon-Cortez",
+  "date": "2026-06-26",
+  "about": "Profile repository with working AI agent demos, autonomous workflows, and enterprise RAG architecture.",
+  "language": "HTML",
+  "url": "https://github.com/rcortez056-spec/Ramon-Cortez"
+ },
+ {
+  "name": "ramon-ai-systems",
+  "date": "2026-07-13",
+  "about": "",
+  "language": "HTML",
+  "url": "https://github.com/rcortez056-spec/ramon-ai-systems"
+ },
+ {
+  "name": "ai-restau",
+  "date": "2026-07-15",
+  "about": "AI Morning Briefing \u2014 Restaurant Operations Demo",
+  "language": "HTML",
+  "url": "https://github.com/rcortez056-spec/ai-restau"
+ },
+ {
+  "name": "email-threat-detection-pipeline",
+  "date": "2026-07-22",
+  "about": "Enterprise-grade 5-node email threat detection and response pipeline built with deterministic guardrails.",
+  "language": "HTML",
+  "url": "https://github.com/rcortez056-spec/email-threat-detection-pipeline"
+ },
+ {
+  "name": ".github",
+  "date": "2026-08-08",
+  "about": "",
+  "language": "",
+  "url": "https://github.com/rcortez056-spec/.github"
+ },
+ {
+  "name": "agent-simulator-engine",
+  "date": "2026-08-08",
+  "about": "An enterprise console interface for simulating multi-agent orchestration",
+  "language": "HTML",
+  "url": "https://github.com/rcortez056-spec/agent-simulator-engine"
+ },
+ {
+  "name": "enterprise-api-drift-workforce",
+  "date": "2026-08-10",
+  "about": "Automated 4-node multi-agent fleet on Relevance AI for schema drift remediation and audit logging.  Set visibility to Public.",
+  "language": "",
+  "url": "https://github.com/rcortez056-spec/enterprise-api-drift-workforce"
+ },
+ {
+  "name": "ai-lead-scoring-crm-enrichment",
+  "date": "2026-08-11",
+  "about": "Parses inbound lead inquiries, enriches company firmographics, and assigns automated intent scores for instant CRM routing.",
+  "language": "",
+  "url": "https://github.com/rcortez056-spec/ai-lead-scoring-crm-enrichment"
+ },
+ {
+  "name": "autonomous-api-integration-mapper",
+  "date": "2026-08-11",
+  "about": "Dynamically parses, maps, and normalizes disparate API payloads and OpenAPI schemas in real time while detecting schema drift.",
+  "language": "",
+  "url": "https://github.com/rcortez056-spec/autonomous-api-integration-mapper"
+ },
+ {
+  "name": "client-onboarding-provisioning-agent",
+  "date": "2026-08-11",
+  "about": "Automates post-purchase workspace setup, credential intake, and project kickoff for seamless client delivery.",
+  "language": "",
+  "url": "https://github.com/rcortez056-spec/client-onboarding-provisioning-agent"
+ },
+ {
+  "name": "smart-proposal-sow-generator",
+  "date": "2026-08-11",
+  "about": "Parses qualified inbound inquiry data and converts technical requirements into a structured, professional Statement of Work and proposal document.",
+  "language": "",
+  "url": "https://github.com/rcortez056-spec/smart-proposal-sow-generator"
+ },
+ {
+  "name": "multi-source-content-agent",
+  "date": "2026-08-12",
+  "about": "Autonomous multi-agent pipeline spec designed to ingest technical documentation or transcripts and transform them into structured, platform-optimized technical content.",
+  "language": "",
+  "url": "https://github.com/rcortez056-spec/multi-source-content-agent"
+ },
+ {
+  "name": "two-way-dispatcher",
+  "date": "2026-09-01",
+  "about": "Orchestration: Relevance AI Multi-Agent Workflows",
+  "language": "HTML",
+  "url": "https://github.com/rcortez056-spec/two-way-dispatcher"
+ },
+ {
+  "name": "ramons-intake-assistant",
+  "date": "2026-09-10",
+  "about": "Client Scope & System Matching Engine",
+  "language": "HTML",
+  "url": "https://github.com/rcortez056-spec/ramons-intake-assistant"
+ },
+ {
+  "name": "hacktoberfest-2026-build-for-a-friend",
+  "date": "2026-10-02",
+  "about": "Privacy-first local agent workforce and schema specifications for Hacktoberfest 2026",
+  "language": "",
+  "url": "https://github.com/rcortez056-spec/hacktoberfest-2026-build-for-a-friend"
+ },
+ {
+  "name": "touchgrass-field-agent",
+  "date": "2026-10-05",
+  "about": "",
+  "language": "",
+  "url": "https://github.com/rcortez056-spec/touchgrass-field-agent"
+ },
+ {
+  "name": "amazon-private-triage-agent",
+  "date": "2026-10-06",
+  "about": "An autonomous multi-agent triage workflow built using Relevance AI",
+  "language": "",
+  "url": "https://github.com/rcortez056-spec/amazon-private-triage-agent"
+ },
+ {
+  "name": "nebius-nvidia-agent-engine",
+  "date": "2026-10-06",
+  "about": "Autonomous multi-agent workflow engine powered by NVIDIA Nemotron and Nebius Token Factory.",
+  "language": "",
+  "url": "https://github.com/rcortez056-spec/nebius-nvidia-agent-engine"
+ },
+ {
+  "name": "paypal-dispute-triage-agent",
+  "date": "2026-10-06",
+  "about": "",
+  "language": "",
+  "url": "https://github.com/rcortez056-spec/paypal-dispute-triage-agent"
+ },
+ {
+  "name": "life-after-code-agent",
+  "date": "2026-10-08",
+  "about": "",
+  "language": "HTML",
+  "url": "https://github.com/rcortez056-spec/life-after-code-agent"
+ },
+ {
+  "name": "life-after-code-agent-v2",
+  "date": "2026-10-08",
+  "about": "An open-source, multi-agent automated orchestration system built to demonstrate production-grade reliability, secure pipeline engineering, and end-to-end integration.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/life-after-code-agent-v2"
+ },
+ {
+  "name": "tastegraph-agent-pipeline",
+  "date": "2026-10-09",
+  "about": "TasteGraph Agent Pipeline",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/tastegraph-agent-pipeline"
+ },
+ {
+  "name": "cloudbuild-developer-connect-fix",
+  "date": "2026-10-10",
+  "about": "Fixing Cloud Build Developer Connect 403 error",
+  "language": "",
+  "url": "https://github.com/rcortez056-spec/cloudbuild-developer-connect-fix"
+ },
+ {
+  "name": "linkedin-content-security-audit",
+  "date": "2026-10-14",
+  "about": "Real-time scanner that detects and redacts exposed credentials, API keys, and secrets before you publish to LinkedIn.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/linkedin-content-security-audit"
+ },
+ {
+  "name": "Learn-AR-with-SPECS",
+  "date": "2026-10-16",
+  "about": "",
+  "language": "",
+  "url": "https://github.com/rcortez056-spec/Learn-AR-with-SPECS"
+ },
+ {
+  "name": "climate-data-poisoning-detector",
+  "date": "2026-10-16",
+  "about": "Real-time stream-processing and validation security layer for  Hackathon",
+  "language": "",
+  "url": "https://github.com/rcortez056-spec/climate-data-poisoning-detector"
+ },
+ {
+  "name": "dreamdex-bot-kit",
+  "date": "2026-10-19",
+  "about": "Containerized trading bot pipeline for DreamDEX (Somnia's on-chain CLOB) \u2014 deployed via GitHub and Railway",
+  "language": "",
+  "url": "https://github.com/rcortez056-spec/dreamdex-bot-kit"
+ },
+ {
+  "name": "ai-architecture-breakdown",
+  "date": "2026-10-22",
+  "about": "Modern AI system architecture must move beyond single-prompt interfaces to orchestrated, multi-agent pipelines. ",
+  "language": "",
+  "url": "https://github.com/rcortez056-spec/ai-architecture-breakdown"
+ },
+ {
+  "name": "data-poisoning-detector",
+  "date": "2026-10-22",
+  "about": "An enterprise-grade, low-code security agent that ingests incoming dataset streams, scans for malicious prompt injection and data-poisoning patterns, and executes real-time quarantine protocols.",
+  "language": "HTML",
+  "url": "https://github.com/rcortez056-spec/data-poisoning-detector"
+ },
+ {
+  "name": "disaster-relief-triage",
+  "date": "2026-10-22",
+  "about": "Disaster Relief Triage & Autonomous Dispatch",
+  "language": "HTML",
+  "url": "https://github.com/rcortez056-spec/disaster-relief-triage"
+ },
+ {
+  "name": "failsafe-gateway-system",
+  "date": "2026-10-23",
+  "about": "Automated fail-safe gateway for multi-agent workflows \u2014 routes unhandled edge cases to quarantine and prevents cascading failures.",
+  "language": "HTML",
+  "url": "https://github.com/rcortez056-spec/failsafe-gateway-system"
+ },
+ {
+  "name": "campus-sentinel",
+  "date": "2026-10-24",
+  "about": "Hazard report intake, personal-detail redaction, and rules-based triage demo for campus safety reporting. Simulated data only.",
+  "language": "HTML",
+  "url": "https://github.com/rcortez056-spec/campus-sentinel"
+ },
+ {
+  "name": "solving-fragmented-intelligence",
+  "date": "2026-10-24",
+  "about": "AI Solutions Architect building autonomous agent systems \u2014 safety layers, voice agents, B2B automation. San Diego.",
+  "language": "",
+  "url": "https://github.com/rcortez056-spec/solving-fragmented-intelligence"
+ },
+ {
+  "name": "twitch-codex-agent",
+  "date": "2026-10-24",
+  "about": "twitch-codex-agent",
+  "language": "",
+  "url": "https://github.com/rcortez056-spec/twitch-codex-agent"
+ },
+ {
+  "name": "local-assist",
+  "date": "2026-10-28",
+  "about": "A lightweight, offline-first text utility built for the AI Yako Hackathon (Offline AI Apps Track).",
+  "language": "",
+  "url": "https://github.com/rcortez056-spec/local-assist"
+ },
+ {
+  "name": "PortaldotHack",
+  "date": "2026-10-29",
+  "about": "A low-code orchestration platform for the Polkadot ecosystem",
+  "language": "",
+  "url": "https://github.com/rcortez056-spec/PortaldotHack"
+ },
+ {
+  "name": "gitbridge-ai",
+  "date": "2026-10-30",
+  "about": "Open source Node.js webhook server that uses AI to automate GitHub repo management \u2014 issue triage, PR summaries, stale branch detection, and label routing in real time.",
+  "language": "JavaScript",
+  "url": "https://github.com/rcortez056-spec/gitbridge-ai"
+ },
+ {
+  "name": "coingecko_connector",
+  "date": "2026-10-31",
+  "about": "A collection of modular Python API connectors for fetching financial, weather, news, and astronomy data.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/coingecko_connector"
+ },
+ {
+  "name": "qnx-realtime-monitor",
+  "date": "2026-11-03",
+  "about": "Real-time system monitor for QNX 8.0 \u2014 cross-compiled for x86_64 and aarch64le using QNX SDP 8.0 toolchain",
+  "language": "C",
+  "url": "https://github.com/rcortez056-spec/qnx-realtime-monitor"
+ },
+ {
+  "name": "agent-os",
+  "date": "2026-11-04",
+  "about": "Multi-agent workflow engine integrated with team communication platforms using Switch.",
+  "language": "",
+  "url": "https://github.com/rcortez056-spec/agent-os"
+ },
+ {
+  "name": "storefront-ab-lab",
+  "date": "2026-11-04",
+  "about": "",
+  "language": "",
+  "url": "https://github.com/rcortez056-spec/storefront-ab-lab"
+ },
+ {
+  "name": "four-system-unified-pipeline",
+  "date": "2026-11-06",
+  "about": "An autonomous, low-code multi-agent pipeline executing inbound data capture, live scraping, LLM generation, and routing loops.",
+  "language": "HTML",
+  "url": "https://github.com/rcortez056-spec/four-system-unified-pipeline"
+ },
+ {
+  "name": "ramon-pipeline-demo",
+  "date": "2026-11-07",
+  "about": "Production-grade multi-agent orchestration pipeline featuring automated validation, enrichment, generation, delivery, and analytics workflow stages.",
+  "language": "",
+  "url": "https://github.com/rcortez056-spec/ramon-pipeline-demo"
+ },
+ {
+  "name": "self-healing-orchestration-pipeline",
+  "date": "2026-11-07",
+  "about": "Autonomous agent pipeline featuring dynamic schema patching, deterministic error handling, and automated SLA recovery.",
+  "language": "HTML",
+  "url": "https://github.com/rcortez056-spec/self-healing-orchestration-pipeline"
+ },
+ {
+  "name": "insightstream-datathon",
+  "date": "2026-11-08",
+  "about": "Exploratory data analysis, multi-variable profiling, and strategic insight framework for Sheridan Datathon 2026.",
+  "language": "",
+  "url": "https://github.com/rcortez056-spec/insightstream-datathon"
+ },
+ {
+  "name": "personal-automation-reactive",
+  "date": "2026-11-09",
+  "about": "A production-grade, event-driven personal automation architecture built for asynchronous execution and automated trigger handling",
+  "language": "Solidity",
+  "url": "https://github.com/rcortez056-spec/personal-automation-reactive"
+ },
+ {
+  "name": "rcortez056-spec",
+  "date": "2026-11-09",
+  "about": "Production-grade AI agent systems, multi-agent pipelines, and autonomous workflow architecture. 60 agents built. Proof of work inside.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/rcortez056-spec"
+ },
+ {
+  "name": "Agent-Bottleneck-Checker",
+  "date": "2026-11-10",
+  "about": "Diagnostic tool for identifying throughput constraints and routing failures in multi-agent AI pipelines.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/Agent-Bottleneck-Checker"
+ },
+ {
+  "name": "spec-assets",
+  "date": "2026-11-11",
+  "about": "",
+  "language": "",
+  "url": "https://github.com/rcortez056-spec/spec-assets"
+ },
+ {
+  "name": "agentweb-core",
+  "date": "2026-11-12",
+  "about": "An open-source browser-based agent network runtime conforming to the open agentic web specification.",
+  "language": "JavaScript",
+  "url": "https://github.com/rcortez056-spec/agentweb-core"
+ },
+ {
+  "name": "hybridguard-ai",
+  "date": "2026-11-12",
+  "about": "",
+  "language": "JavaScript",
+  "url": "https://github.com/rcortez056-spec/hybridguard-ai"
+ },
+ {
+  "name": "localgraph-core",
+  "date": "2026-11-12",
+  "about": "Embedded zero-server graph memory engine for autonomous AI agents.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/localgraph-core"
+ },
+ {
+  "name": "wordchain2026",
+  "date": "2026-11-14",
+  "about": "",
+  "language": "TypeScript",
+  "url": "https://github.com/rcortez056-spec/wordchain2026"
+ },
+ {
+  "name": "agent-pipeline",
+  "date": "2026-11-16",
+  "about": "Production-grade autonomous agent pipeline with CI/CD automation, telemetry auditing, and code quality enforcement via GitHub Actions.",
+  "language": "",
+  "url": "https://github.com/rcortez056-spec/agent-pipeline"
+ },
+ {
+  "name": "Autonomous-Agent-Pipeline",
+  "date": "2026-11-17",
+  "about": "",
+  "language": "",
+  "url": "https://github.com/rcortez056-spec/Autonomous-Agent-Pipeline"
+ },
+ {
+  "name": "sentinel_guard_engine",
+  "date": "2026-11-18",
+  "about": "Rules-based guard engine for screening and quarantining untrusted inputs before they reach downstream AI agents or storage.",
+  "language": "HTML",
+  "url": "https://github.com/rcortez056-spec/sentinel_guard_engine"
+ },
+ {
+  "name": "truth-engine-immutable-ledger",
+  "date": "2026-11-22",
+  "about": "Append-only event log with hash chaining. Browser demo using a simple hash; SHA-256 planned for real use.",
+  "language": "HTML",
+  "url": "https://github.com/rcortez056-spec/truth-engine-immutable-ledger"
+ },
+ {
+  "name": "automonous-lead-intelligence-system",
+  "date": "2026-11-23",
+  "about": "A self-serve, multi-agent AI pipeline that researches, scores, and generates personalized outreach for B2B leads \u2014 built on Relevance AI and Claude API.",
+  "language": "HTML",
+  "url": "https://github.com/rcortez056-spec/automonous-lead-intelligence-system"
+ },
+ {
+  "name": "ai-architect-demos",
+  "date": "2026-11-25",
+  "about": "Interactive AI workflow visualizations \u2014 automation pipeline and tool stack demos",
+  "language": "HTML",
+  "url": "https://github.com/rcortez056-spec/ai-architect-demos"
+ },
+ {
+  "name": "restaurant-ai-orchestration",
+  "date": "2026-11-25",
+  "about": "Multi-agent AI orchestration pipeline for restaurants \u2014 routes signals to Caption, Briefing, and Review Reply agents in real time",
+  "language": "HTML",
+  "url": "https://github.com/rcortez056-spec/restaurant-ai-orchestration"
+ },
+ {
+  "name": "toggle-wars-agent",
+  "date": "2026-11-25",
+  "about": "AI agent that parses natural language prompts to create and ship Flagsmith feature flags with human approval",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/toggle-wars-agent"
+ },
+ {
+  "name": "crypto-brief-agent",
+  "date": "2026-11-26",
+  "about": "CLI agent that fetches live crypto data using the CoinMarketCap API",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/crypto-brief-agent"
+ },
+ {
+  "name": "ramoncortezai-demos",
+  "date": "2026-12-01",
+  "about": "AI cybersecurity demos \u2014 Avengers SOC and ARS Autonomous Reasoning System",
+  "language": "HTML",
+  "url": "https://github.com/rcortez056-spec/ramoncortezai-demos"
+ },
+ {
+  "name": "airlock",
+  "date": "2026-12-04",
+  "about": "Egress & API Action Firewall: scores outbound agent API calls against a threat rules engine before they fire, and logs BLOCK/QUARANTINE/ALLOW verdicts to a tamper-evident SHA-256 hash-chained ledger. Zero dependencies.",
+  "language": "JavaScript",
+  "url": "https://github.com/rcortez056-spec/airlock"
+ },
+ {
+  "name": "eval-cost-router",
+  "date": "2026-12-06",
+  "about": "Complexity-based LLM model router with cost ledger. Python, tested, no API calls.",
+  "language": "HTML",
+  "url": "https://github.com/rcortez056-spec/eval-cost-router"
+ },
+ {
+  "name": "agent-guardrail-cli",
+  "date": "2026-12-07",
+  "about": "CLI that audits and blocks unsafe AI agent actions before they fire \u2014 pass/fail verdicts and an immutable audit trail.",
+  "language": "HTML",
+  "url": "https://github.com/rcortez056-spec/agent-guardrail-cli"
+ },
+ {
+  "name": "agent-stress-simulator",
+  "date": "2026-12-07",
+  "about": "Stress test AI agents against adversarial inputs \u2014 prompt injection, malformed JSON, and rate-limit drops \u2014 with a live readiness score.",
+  "language": "HTML",
+  "url": "https://github.com/rcortez056-spec/agent-stress-simulator"
+ },
+ {
+  "name": "ai-architecture-blueprints",
+  "date": "2026-12-07",
+  "about": "Visual reference for production AI systems \u2014 RAG pipelines, multi-agent orchestration, state machines, and vector store architecture.",
+  "language": "HTML",
+  "url": "https://github.com/rcortez056-spec/ai-architecture-blueprints"
+ },
+ {
+  "name": "doc-ingestion-pipeline",
+  "date": "2026-12-07",
+  "about": "Live dashboard showing multi-format document ingestion with token tracking, chunk sizing, and normalized JSON output.",
+  "language": "HTML",
+  "url": "https://github.com/rcortez056-spec/doc-ingestion-pipeline"
+ },
+ {
+  "name": "sentinel-os",
+  "date": "2026-12-08",
+  "about": "Design and stub modules for a distributed agent operating system: runtime, sandbox, mesh and a hash-chained ledger.",
+  "language": "HTML",
+  "url": "https://github.com/rcortez056-spec/sentinel-os"
+ },
+ {
+  "name": "adversarial-evolution-arena",
+  "date": "2026-12-09",
+  "about": "Red vs blue agent swarms fight over a live system topology. The graph rewires itself to survive, every mutation is SHA-256 hash-chained, and the hardened architecture exports as LangGraph code.",
+  "language": "HTML",
+  "url": "https://github.com/rcortez056-spec/adversarial-evolution-arena"
+ },
+ {
+  "name": "durable-agent-workflow",
+  "date": "2026-12-09",
+  "about": "Crash-safe multi-agent workflow engine with checkpointed state, guardrails, and a tamper-evident audit log. Built by Ramon Cortez.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/durable-agent-workflow"
+ },
+ {
+  "name": "strata",
+  "date": "2026-12-10",
+  "about": "Your git history, drawn as a landscape. Python engine, JavaScript front end.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/strata"
+ },
+ {
+  "name": "readme-check",
+  "date": "2026-12-11",
+  "about": "Checks a README's links, file paths and commands against the repo. Python, no dependencies.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/readme-check"
+ },
+ {
+  "name": "agent-trace-diff",
+  "date": "2026-12-12",
+  "about": "Compare a folder of AI agent runs with one good run and group them by where they first went wrong. Python, standard library only.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/agent-trace-diff"
+ },
+ {
+  "name": "env-check",
+  "date": "2026-12-12",
+  "about": "Compares the environment variables your code reads with your .env.example. Python and JavaScript, standard library only.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/env-check"
+ },
+ {
+  "name": "cron-map",
+  "date": "2026-12-13",
+  "about": "Draw a crontab as a week map, find jobs that start together, and get suggested minute changes. Python, no dependencies.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/cron-map"
+ },
+ {
+  "name": "log-lens",
+  "date": "2026-12-13",
+  "about": "Turn a log file into an error timeline: spikes, grouped repeated errors, and quiet gaps. Python, no dependencies.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/log-lens"
+ },
+ {
+  "name": "schema-drift",
+  "date": "2026-12-13",
+  "about": "Compare two JSON samples and see what changed in their structure, and which changes would break code. Includes an interactive report.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/schema-drift"
+ },
+ {
+  "name": "paste-guard",
+  "date": "2026-12-14",
+  "about": "Check text for secrets and personal data before you paste it. Runs in your browser, nothing is sent anywhere.",
+  "language": "JavaScript",
+  "url": "https://github.com/rcortez056-spec/paste-guard"
+ },
+ {
+  "name": "retry-storm",
+  "date": "2026-12-14",
+  "about": "Retry with backoff, jitter and a shared retry budget, plus a simulator that shows why the budget matters.",
+  "language": "JavaScript",
+  "url": "https://github.com/rcortez056-spec/retry-storm"
+ },
+ {
+  "name": "answer-checker",
+  "date": "2026-12-15",
+  "about": "Rule checks for LLM output (JSON schema, numbers, phrases) plus a cascade that escalates to a bigger model only when a check fails.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/answer-checker"
+ },
+ {
+  "name": "agent-action-ledger",
+  "date": "2026-12-16",
+  "about": "Tamper-evident log of what AI agents did. Hash-chained entries, a verify command and replay. Python, no dependencies.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/agent-action-ledger"
+ },
+ {
+  "name": "red-team-harness",
+  "date": "2026-12-16",
+  "about": "Attack your own AI agent and see what breaks: prompt injection, secret leaks and tool misuse, checked with plain rules. Python no dependencies.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/red-team-harness"
+ },
+ {
+  "name": "run-budget-guard",
+  "date": "2026-12-16",
+  "about": "Hard limits and loop detection for AI agent runs. Caps tokens, cost, steps and time, with a plain stop report. Python, no dependencies.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/run-budget-guard"
+ },
+ {
+  "name": "prompt-clash",
+  "date": "2026-12-17",
+  "about": "Find instructions that contradict each other inside an AI agent's system prompt. Offline, zero dependencies, CI-friendly exit codes.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/prompt-clash"
+ },
+ {
+  "name": "agent-reliability",
+  "date": "2026-12-18",
+  "about": "Pre-deploy gate for AI agent repos: MCP config, secrets, env vars, schema drift, logs and retry loops in one report. CLI and GitHub Action.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/agent-reliability"
+ },
+ {
+  "name": "mcp-config-audit",
+  "date": "2026-12-18",
+  "about": "Static audit of MCP server config files. Flags hardcoded secrets, unpinned packages, broad paths, cleartext URLs, shell strings, privileged runs and disabled TLS checks.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/mcp-config-audit"
+ },
+ {
+  "name": "context-compactor",
+  "date": "2026-12-19",
+  "about": "Shrink a long AI chat history to a token budget, and check which facts survived. Python and CLI, no dependencies.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/context-compactor"
+ },
+ {
+  "name": "guarded-agent-runner",
+  "date": "2026-12-20",
+  "about": "Run AI agents through a duplicate guard, a loop watchdog and a tamper-evident ledger. Python and CLI, no dependencies.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/guarded-agent-runner"
+ },
+ {
+  "name": "handoff-watchdog",
+  "date": "2026-12-20",
+  "about": "Find handoff loops, repeated messages and deadlocks in a multi-agent trace. Python and CLI, no dependencies.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/handoff-watchdog"
+ },
+ {
+  "name": "json-repair",
+  "date": "2026-12-20",
+  "about": "Repairs the broken JSON that language models write and lists every change it made. Live demo, stdlib only.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/json-repair"
+ },
+ {
+  "name": "similar-prompt-cache",
+  "date": "2026-12-20",
+  "about": "Prompt cache that reuses near-identical answers and refuses wrong matches. Stdlib only.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/similar-prompt-cache"
+ },
+ {
+  "name": "crashproof-agent",
+  "date": "2026-12-21",
+  "about": "One agent loop that repairs bad JSON, retries, compacts history, runs side effects once and stops loops. Tamper-evident log. Stdlib only.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/crashproof-agent"
+ },
+ {
+  "name": "llm-cassette",
+  "date": "2026-12-21",
+  "about": "Record a model's replies once, replay them in tests. No live model calls. Stdlib only.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/llm-cassette"
+ },
+ {
+  "name": "finish-audit",
+  "date": "2026-12-22",
+  "about": "Find LLM responses that were silently cut off in your saved API logs. Flags truncated tool calls and broken arguments. Python, no dependencies.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/finish-audit"
+ },
+ {
+  "name": "grade-wobble",
+  "date": "2026-12-22",
+  "about": "Grade each essay several times with an AI grader and flag the grades that move. Python, no dependencies.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/grade-wobble"
+ },
+ {
+  "name": "pass-rate",
+  "date": "2026-12-22",
+  "about": "Run a command many times and see how often it really passes, with an honest confidence range. Built for flaky AI agent tests. Python, no dependencies.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/pass-rate"
+ },
+ {
+  "name": "repeatproof",
+  "date": "2026-12-23",
+  "about": "Run an AI agent's tasks many times and prove how often and how steadily it gets them right. Pass-rate range, answer steadiness and cut-off detection in one verdict, then re-check saved runs in CI with no model. Python, no dependencies.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/repeatproof"
+ },
+ {
+  "name": "factrelay",
+  "date": "2026-12-24",
+  "about": "Do the facts survive the handoff? Runs an agent-to-agent handoff many times, checks every fact, and saves a proof anyone can re-check without a model.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/factrelay"
+ },
+ {
+  "name": "agent-date-check",
+  "date": "2026-12-25",
+  "about": "Catches wrong dates in AI agent logs: weekdays that don't match, dates that don't exist, and messages that say one day while the tool call booked another.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/agent-date-check"
+ },
+ {
+  "name": "cloud-climb",
+  "date": "2026-12-25",
+  "about": "60-second cloud-hopping booth game. Built for the Cloud9 x JetBrains: Sky's The Limit Hackathon.",
+  "language": "JavaScript",
+  "url": "https://github.com/rcortez056-spec/cloud-climb"
+ },
+ {
+  "name": "agent-flight-recorder",
+  "date": "2026-12-26",
+  "about": "Record what an AI agent did, replay it, and turn failures into tests. Runs on your own computer.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/agent-flight-recorder"
+ },
+ {
+  "name": "agent-black-box",
+  "date": "2026-12-27",
+  "about": "Stop a risky AI agent action, record the run, and turn it into a test.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/agent-black-box"
+ },
+ {
+  "name": "tool-lint",
+  "date": "2026-12-27",
+  "about": "Check that your AI agent's tool list still matches the Python code behind it.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/tool-lint"
+ },
+ {
+  "name": "left-open",
+  "date": "2026-12-28",
+  "about": "Find what an AI agent run opened and never closed.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/left-open"
+ },
+ {
+  "name": "same-story",
+  "date": "2026-12-30",
+  "about": "Do your README, website and store listing say the same thing? Finds prices, versions and counts that don't match",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/same-story"
+ },
+ {
+  "name": "year-one",
+  "date": "2026-12-30",
+  "about": "",
+  "language": "HTML",
+  "url": "https://github.com/rcortez056-spec/year-one"
+ }
+]
