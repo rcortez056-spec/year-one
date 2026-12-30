@@ -64,7 +64,7 @@ Promise.all([load("data.json"), load("milestones.json"), load("totals.json")]).t
     const bar = el("span", "", "bar");
     const count = inMonth(repos, key).length;
     bar.style.height = (count / most * 130) + "px";
-    button.setAttribute("aria-label", label(key, "long") + ", " + count + " new repos");
+    button.setAttribute("aria-label", label(key, "long") + ", " + count + (count === 1 ? " new repo" : " new repos"));
     button.append(bar, el("span", label(key, "short")));
     button.onclick = () => show(key);
     byId("months").append(button);
@@ -83,7 +83,7 @@ Promise.all([load("data.json"), load("milestones.json"), load("totals.json")]).t
       section.append(card);
     });
     const made = inMonth(repos, key);
-    if (made.length) section.append(el("p", made.length + " new repos", "quiet"));
+    if (made.length) section.append(el("p", made.length + (made.length === 1 ? " new repo" : " new repos"), "quiet"));
     made.forEach(r => {
       const card = el("a", "", "card");
       card.href = r.url;
