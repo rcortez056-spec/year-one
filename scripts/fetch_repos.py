@@ -6,10 +6,11 @@ import sys
 import urllib.request
 
 USER = "rcortez056-spec"
+LAST_DAY = "2026-12-31"  # this is a 2026 archive
 
 
 def pick(repos):
-    kept = [r for r in repos if not r.get("private") and not r.get("fork")]
+    kept = [r for r in repos if not r.get("private") and not r.get("fork") and r["created_at"][:10] <= LAST_DAY]
     return sorted(
         (
             {
