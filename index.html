@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Year One · Ramon Cortez</title>
+<style>
+  :root { --bg:#0f0f0f; --card:#191919; --text:#f2efe8; --soft:#a8a39a; --gold:#C9A96E; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.55 system-ui,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:48px 16px 64px; }
+  h1 { font-size:clamp(3rem,12vw,5.5rem); margin:0; color:var(--gold); line-height:1; }
+  .sub { color:var(--soft); margin:12px 0 32px; }
+  .totals { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:40px; }
+  .totals div { flex:1 1 130px; background:var(--card); border-radius:10px; padding:14px; }
+  .totals b { display:block; font-size:1.8rem; color:var(--gold); }
+  .totals span { color:var(--soft); font-size:.9rem; }
+  .months { display:flex; align-items:flex-end; gap:4px; height:170px; }
+  .months button { flex:1; min-width:0; height:100%; display:flex; flex-direction:column; justify-content:flex-end; align-items:center; gap:6px; background:none; border:0; padding:0; color:var(--soft); font:12px system-ui,sans-serif; cursor:pointer; }
+  .bar { width:100%; min-height:4px; background:#3a352b; border-radius:4px 4px 0 0; }
+  .months button[aria-pressed="true"] .bar { background:var(--gold); }
+  .months button[aria-pressed="true"] { color:var(--text); }
+  h2 { margin:32px 0 12px; color:var(--gold); }
+  .card { display:block; background:var(--card); border-radius:10px; padding:14px 16px; margin-bottom:10px; color:inherit; text-decoration:none; overflow-wrap:anywhere; }
+  .card.win { border:1px solid var(--gold); }
+  .card small { color:var(--soft); display:block; }
+  a.card:hover, a.card:focus-visible { outline:1px solid var(--gold); }
+  .quiet { color:var(--soft); }
+  footer { margin-top:48px; color:var(--soft); }
+  footer a { color:var(--gold); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Year One</h1>
+  <p class="sub">Ramon Cortez, San Diego. I started with AI on December 17, 2025. This is what happened next.</p>
+  <div class="totals" id="totals"></div>
+  <div class="months" id="months" role="group" aria-label="Pick a month. Bar height is new public repos."></div>
+  <p class="quiet">Bar height: new public repos. Tap a month, or use the arrow keys.</p>
+  <section id="month" aria-live="polite"></section>
+  <footer>Repo dates come from GitHub. Milestones and totals are written by me. <a href="https://github.com/rcortez056-spec">My GitHub</a></footer>
+</main>
+<script>
+const byId = id => document.getElementById(id);
+function el(tag, text, className) {
+  const node = document.createElement(tag);
+  if (text) node.textContent = text;
+  if (className) node.className = className;
+  return node;
+}
+const load = name => fetch(name).then(r => { if (!r.ok) throw new Error(name); return r.json(); });
+const months = ["2025-12"];
+for (let m = 1; m <= 12; m++) months.push("2026-" + String(m).padStart(2, "0"));
+const label = (key, style) => new Date(key + "-15").toLocaleDateString("en-US", { month: style, year: style === "long" ? "numeric" : undefined });
+
+Promise.all([load("data.json"), load("milestones.json"), load("totals.json")]).then(([repos, milestones, totals]) => {
+  totals.concat({ number: String(repos.length), label: "public repos" }).forEach(t => {
+    const box = el("div"); box.append(el("b", t.number), el("span", t.label)); byId("totals").append(box);
+  });
+  const inMonth = (list, key) => list.filter(x => x.date.startsWith(key));
+  const most = Math.max(1, ...months.map(k => inMonth(repos, k).length));
+  const buttons = months.map(key => {
+    const button = el("button");
+    const bar = el("span", "", "bar");
+    const count = inMonth(repos, key).length;
+    bar.style.height = (count / most * 130) + "px";
+    button.setAttribute("aria-label", label(key, "long") + ", " + count + " new repos");
+    button.append(bar, el("span", label(key, "short")));
+    button.onclick = () => show(key);
+    byId("months").append(button);
+    return button;
+  });
+  let current;
+  function show(key) {
+    current = key;
+    buttons.forEach((b, i) => b.setAttribute("aria-pressed", months[i] === key));
+    const section = byId("month");
+    section.replaceChildren(el("h2", label(key, "long")));
+    const moments = inMonth(milestones, key);
+    moments.forEach(m => {
+      const card = el("div", "", m.win ? "card win" : "card");
+      card.append(el("strong", m.title), el("small", m.text));
+      section.append(card);
+    });
+    const made = inMonth(repos, key);
+    if (made.length) section.append(el("p", made.length + " new repos", "quiet"));
+    made.forEach(r => {
+      const card = el("a", "", "card");
+      card.href = r.url;
+      card.append(el("strong", r.name), el("small", r.about));
+      section.append(card);
+    });
+    if (!moments.length && !made.length) section.append(el("p", "Heads down, learning.", "quiet"));
+  }
+  document.addEventListener("keydown", e => {
+    const step = { ArrowLeft: -1, ArrowRight: 1 }[e.key];
+    if (!step) return;
+    const next = months.indexOf(current) + step;
+    if (months[next]) show(months[next]);
+  });
+  show(months[0]);
+}).catch(() => { byId("month").textContent = "Could not load the archive. Please refresh."; });
+</script>
+</body>
+</html>
