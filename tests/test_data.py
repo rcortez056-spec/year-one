@@ -18,6 +18,10 @@ class PickTests(unittest.TestCase):
         ])
         self.assertEqual([r["name"] for r in picked], ["open"])
 
+    def test_nothing_after_2026(self):
+        picked = pick([repo("last", "2026-12-31T10:00:00Z"), repo("next", "2027-01-01T10:00:00Z")])
+        self.assertEqual([r["name"] for r in picked], ["last"])
+
     def test_oldest_first(self):
         picked = pick([repo("b", "2026-09-01T00:00:00Z"), repo("a", "2026-07-01T00:00:00Z")])
         self.assertEqual([r["date"] for r in picked], ["2026-07-01", "2026-09-01"])
