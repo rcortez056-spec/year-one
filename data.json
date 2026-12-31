@@ -754,5 +754,12 @@
   "about": "My first year with AI, month by month. Built for the DEV New Year Challenge.",
   "language": "HTML",
   "url": "https://github.com/rcortez056-spec/year-one"
+ },
+ {
+  "name": "birthday-cake",
+  "date": "2026-12-31",
+  "about": "A birthday cake with one candle for every GitHub repo. Failing builds make their candle smoke.",
+  "language": "Python",
+  "url": "https://github.com/rcortez056-spec/birthday-cake"
  }
 ]
